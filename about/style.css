@@ -1,0 +1,271 @@
+body{
+    background-color: black;
+    color: white;
+}
+.box{
+     /* border: 2px solid red; */
+    padding-top: 15px;
+    padding-bottom: 10px;  
+    border: 1px solid black;
+    background-color: black;
+    padding-top: 15px;
+    padding-bottom: 10px; 
+     position: sticky;
+  width: 100%;
+  top: 0;
+  /* z-index: 1000; */   
+}
+.header{
+    display: flex;
+}
+.header-logo{
+    margin-left: 270px;
+}
+.nav-items{
+    display: inline-flex;
+    list-style-type: none;
+    margin-left: 490px;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+i{
+    color: white;
+    /* display: inline-block; */
+    /* margin-left: 60px; */
+}
+.nav-item{
+    margin-right: 40px;
+}
+.nav-item2{
+    list-style-type: none;
+    margin-left: px;
+    border: 1px solid red;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    /* padding: 20px; */
+    background-color: red;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Section Layout */
+.restaurant-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-bottom: 60px;
+}
+
+.image-container img,
+.image-grid img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Top section - image left, text right */
+.image-container {
+  flex: 1 1 45%;
+  padding: 10px;
+}
+
+.text-container {
+  flex: 1 1 50%;
+  padding: 10px 20px;
+}
+
+h1, h2 {
+  color: #fff;
+  margin-bottom: 15px;
+  /* border-bottom: 2px solid #c0392b; */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Bottom section - text left, images right */
+.image-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  flex: 1 1 45%;
+  padding: 10px;
+}
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 50px;
+}
+#h1{
+     margin-left: 170px;
+}
+.franchise {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 60px;
+  gap: 30px;
+}
+
+.franchise img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.text h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.text p {
+  color: #ccc;
+  font-size: 1em;
+  text-align: justify;
+}
+.franchise2{
+  display: flex;
+  margin-top: 0px;
+  justify-content: center;
+}
+.text2{
+  margin-left: 100px;
+}
+#p{
+  color: whitesmoke;
+}
+.franchise3{
+  display: flex;
+  justify-content: center;
+}
+.text3{
+  margin-left: 100px;
+}
+.head{
+  text-align: center;
+  margin-bottom: 0px
+}
+.card-container1{
+  display: flex;
+  justify-content:center;
+}
+.card1{
+  margin-right: 20px;
+  /* border: 1px solid red; */
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+    background: #ffffff0f;
+}
+.card2{
+  /* border: 1px solid red; */
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+  margin-right: 20px;
+    background: #ffffff0f;
+}
+.card3{
+  /* border: 1px solid #ffffff0f; */
+  background: #ffffff0f;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+}
+.card-container2{
+  display: flex;
+  /* justify-content: center; */
+  margin-top: 20px;
+}
+.card4{
+  /* border: 1px solid #ffffff0f; */
+  background: #ffffff0f;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+  margin-left: 310px;
+}
+.card5{
+  /* border: 1px solid #ffffff0f; */
+  background: #ffffff0f;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 20px;
+  margin-left: 20px;
+}
+h5{
+  color: gray;
+}
+.intro-section{
+  text-align: center;
+  margin-bottom: 20px;
+}
+h4{
+  color: gray;
+}
+.card-section3{
+  display: flex;
+  justify-content: center;
+}
+.card-content3{
+  margin-left: 50px;
+}
+
+
+
+.main{
+    float: left;
+    margin-left: 400px;
+}
+.sitelinks{
+    float: left;
+}
+.contactus{
+    float: left;
+    margin-left: 100px;
+}
+.followus{
+    float: left;
+    margin-left: 100px;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+    margin-bottom: 20px;
+}
+#img1{
+    border: 1px solid gray;
+}
+#img2{
+    border: 1px solid gray;
+}
+.footer{
+    color: #fff;
+    float: left;
+    width: 98.50%;
+    padding: 70px 15px 0px 15px;
+    background: rgba(255, 255, 255, 0.06);
+    position: relative;
+    margin-top: 50px;
+}
